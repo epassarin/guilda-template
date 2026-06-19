@@ -3,7 +3,7 @@
 
 commit_msg=$(cat "$1")
 
-if ! echo "$commit_msg" | grep -qE "^(feat|fix|docs|style|refactor|test|chore): .+"; then
+if ! echo "$commit_msg" | grep -qE "^(feat|fix|docs|style|refactor|test|chore|build|ci|perf|revert): .+"; then
   echo "Mensagem inválida!"
   exit 1
 fi
